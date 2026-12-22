@@ -20,6 +20,10 @@
 #include "arch_interrupt.h"
 #include "components/log.h"
 
+/* Cortex-M saves the caller-saved FP registers in hardware (FPCCR.ASPEN), so GCC's FP clobber
+ * warning for interrupt handlers does not apply. */
+#pragma GCC diagnostic ignored "-Wattributes"
+
 #if CONFIG_FREERTOS_TRACE
 #include "trcRecorder.h"
 #endif

@@ -257,7 +257,7 @@ bk_err_t bk_hw_scale_int_enable(scale_id_t id, bool en)
         scale0_hal_int_set(en);
     else
         scale1_hal_int_set(en);
-	return BK_OK;
+    return BK_OK;
 }
 
 
