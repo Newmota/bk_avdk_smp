@@ -6,7 +6,7 @@ menu "GENERAL_DMA"
 	config DMA_LOGIC_CHAN_CNT
 		prompt "Current CPU-CORE software system uses how many dma-logic-channels. \
 		        Total of all CPU-COREs dma logic chan count should be not bigger then total dma hardware supportted channels"
-		int "12"
+		int
 		default 12
 
 	config DMA_LOGIC_CHAN_ID_MIN
@@ -15,7 +15,7 @@ menu "GENERAL_DMA"
 		        The value should be set like this: \
 		        CPU0 is from 0; \
 		        CPU1 is from CPU0_DMA_LOGIC_CHAN_CNT"
-		int "0"
+		int
 		default 0
 endmenu
 

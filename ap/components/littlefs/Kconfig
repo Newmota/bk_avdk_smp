@@ -21,7 +21,6 @@ menu "Littlefs"
 	config LFS_THREADSAFE
 		depends on "LITTLEFS"
 		bool "Thread safe"
-		default y
 
 	endchoice
 endmenu

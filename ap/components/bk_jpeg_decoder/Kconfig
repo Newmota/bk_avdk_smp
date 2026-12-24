@@ -38,7 +38,7 @@ menu "JPEG Decoder"
 		int "Hardware JPEG decode task pirority"
 		default 6
 		depends on JPEG_DECODER_HW
-		help task pirority
-			
+		help
+			task pirority
 
 endmenu
